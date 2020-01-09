@@ -1,6 +1,8 @@
 # openCVについて
 基本ここでは4.2.0版について説明します
 
+~~情報間違ってたらごめんね！~~
+
 [公式Wiki(4.2.0版)](https://docs.opencv.org/4.2.0/index.html)
 
 [日本語Wiki](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/index.html#)
