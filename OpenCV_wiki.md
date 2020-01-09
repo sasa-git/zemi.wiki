@@ -17,7 +17,7 @@ opencv-pythonはそれをpythonで使用できるようにするバインディ�
 
 ## インストール方法
 主に二つある
-- 割と楽なpip を使った方法(多分楽)
+- 割と楽なpip(Pythonのライブラリ管理アプリ) を使った方法(多分楽)
     - [公式ドキュメント(英語だけど確実)](https://pypi.org/project/opencv-python/)
 
     - [ブログ 丁寧な説明で有益なテクニックも書かれてる](http://asukiaaa.blogspot.com/2018/07/pythonopencvraspi.html)
