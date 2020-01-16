@@ -74,6 +74,8 @@ OSのバージョンの違い、OpenCVのバージョンの違いで必ずしも
 
 ### バージョン確認
 
+OSのバージョンを確認します
+
 ```
 -> % lsb_release -a
 No LSB modules are available.
@@ -90,7 +92,7 @@ $ pip install opencv-python
 $ pip install opencv-contrib-python
 ```
 
-⚠️注意⚠️
+### ⚠️注意⚠️
 
 `pip install`でエラーが起きたら
 
@@ -106,7 +108,8 @@ You should consider upgrading via the 'pip install --upgrade pip' command.
 こんなのが出たら、pipのバージョンが違うので怒られてます。最後の行の通りに +sudo をつけて`sudo pip install --upgrade pip`を打ってみましょう。
 sudoつけてなかったら多分許可がありません的なので怒られると思います
 
-早速やってみるぞ〜
+
+インストールが終わったら早速やってみるぞ〜
 
 ```
 -> % python3
