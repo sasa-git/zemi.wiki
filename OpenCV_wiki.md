@@ -124,7 +124,8 @@ Traceback (most recent call last):
 ImportError: libhdf5_serial.so.100: cannot open shared object file: No such file or directory
 ```
 
-ドキュメント通りにやったら怒られました。最後の行をみてみると、`libhdf5_serial.so.100`てのがなさそうです。
+ドキュメント通りにやったら怒られました。最後の行をみてみると、ライブラリの読み込みエラーが。
+`libhdf5_serial.so.100`てのがなさそうです。
 
 `libhdf5-100`でググると、[こんなサイトを見つけました](https://qiita.com/atuyosi/items/5f73baa08c3408f248e8)
 
@@ -163,7 +164,7 @@ AttributeError: module 'cv2.cv2' has no attribute 'version'
 **できたあああああああ**
 
 こんな感じで、エラーとの戦いです。
-エラーと友達になりましょう。 ~~ｴﾗｰｺﾜｸﾅｰｲ~~
+エラーと友達になりましょう。
 
 OpenCVはなぜかインストールが難しかった・・・
 
