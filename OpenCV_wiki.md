@@ -63,7 +63,7 @@ opencv-pythonはそれをpythonで使用できるようにするバインディ�
 
 ```py
 import cv2
-cv2.version
+cv2.__version__
 ```
 
 ## 実際に試してみたインストール方法
