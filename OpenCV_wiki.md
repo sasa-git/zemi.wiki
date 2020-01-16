@@ -159,6 +159,7 @@ AttributeError: module 'cv2.cv2' has no attribute 'version'
 
 こんな感じで、エラーとの戦いです。
 エラーと友達になりましょう。 ~~ｴﾗｰｺﾜｸﾅｰｲ~~
+
 OpenCVはなぜかインストールが難しかった・・・
 
 
