@@ -179,6 +179,8 @@ OpenCVはなぜかインストールが難しかった・・・
 
 [(Wiki)画像を扱う](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/py_tutorials/py_gui/py_image_display/py_image_display.html)
 
+[(Wiki)二値化にチャレンジ](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/py_tutorials/py_imgproc/py_thresholding/py_thresholding.html)
+
 [OpenCVを使わずに画像処理にチャレンジ！](https://qiita.com/secang0/items/1229212a37d8c9922901)
 
 # おまけ camera-test.pyの解説
