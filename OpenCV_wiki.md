@@ -1,4 +1,21 @@
-# openCVについて
+<!-- TOC -->
+
+- [openCVについて](#opencvについて)
+    - [openCVとは？](#opencvとは)
+    - [インストール方法](#インストール方法)
+        - [その他先人達の知恵](#その他先人達の知恵)
+    - [インストールされてるかの確認](#インストールされてるかの確認)
+    - [実際に試してみたインストール方法](#実際に試してみたインストール方法)
+        - [バージョン確認](#バージョン確認)
+        - [⚠️注意⚠️](#注意)
+    - [その他役立ちそうな参考サイト](#その他役立ちそうな参考サイト)
+- [おまけ camera-test.pyの解説](#おまけ-camera-testpyの解説)
+    - [ord()/chr()について](#ordchrについて)
+    - [waitKey(0) についてる0xFFって何？](#waitkey0-についてる0xffって何)
+
+<!-- /TOC -->
+
+# 1. openCVについて
 基本ここでは4.2.0版について説明します
 
 ~~情報間違ってたらごめんね！~~
@@ -7,7 +24,7 @@
 
 [日本語Wiki](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/index.html#)
 
-## openCVとは？
+## 1.1. openCVとは？
 OpenCV（オープンシーヴィ、英語: Open Source Computer Vision Library）とはインテルが開発・公開したオープンソースのコンピュータビジョン向けライブラリ
 ~~By Wikipedia~~
 
@@ -15,7 +32,7 @@ OpenCVはC++で記述されたライブラリ
 opencv-pythonはそれをpythonで使用できるようにするバインディングライブラリ(要するにC++で書かれたopenCVをPythonで使えるようになるもの)[*](https://teratail.com/questions/165179)
 
 
-## インストール方法
+## 1.2. インストール方法
 主に二つある
 - 割と楽なpip(Pythonのライブラリ管理アプリ) を使った方法(多分楽)
     - [公式ドキュメント(英語だけど確実)](https://pypi.org/project/opencv-python/)
@@ -50,14 +67,14 @@ opencv-pythonはそれをpythonで使用できるようにするバインディ�
 
     そしてとにかくググること！！
 
-### その他先人達の知恵
+### 1.2.1. その他先人達の知恵
 [makeで苦戦した先人](https://hakengineer.xyz/2018/01/24/post-950/)
 
 [pipで苦戦した先人](https://qiita.com/XM03/items/48463fd910470b226f22)
 
 [pipで楽を追求した先人(しかし筆者の環境では躓いた)](https://qiita.com/masaru/items/658b24b0806144cfeb1c)
 
-## インストールされてるかの確認
+## 1.3. インストールされてるかの確認
 
 これが動けばとりあえずインストールできてる
 
@@ -66,13 +83,13 @@ import cv2
 cv2.__version__
 ```
 
-## 実際に試してみたインストール方法
+## 1.4. 実際に試してみたインストール方法
 
 pipを使ったインストールを試してみました。
 OSのバージョンの違い、OpenCVのバージョンの違いで必ずしもこれで成功するとは限りません！
 失敗したら笑いましょう。
 
-### バージョン確認
+### 1.4.1. バージョン確認
 
 OSのバージョンを確認します
 
@@ -92,7 +109,7 @@ $ pip install opencv-python
 $ pip install opencv-contrib-python
 ```
 
-### ⚠️注意⚠️
+### 1.4.2. ⚠️注意⚠️
 
 `pip install`でエラーが起きたら
 
@@ -169,7 +186,7 @@ AttributeError: module 'cv2.cv2' has no attribute 'version'
 OpenCVはなぜかインストールが難しかった・・・
 
 
-## その他役立ちそうな参考サイト
+## 1.5. その他役立ちそうな参考サイト
 
 [OpenCVインストール](https://qiita.com/takahiro_itazuri/items/a67dd3bb7f5f88ca9dd8#compile-and-install-opencv)
 
@@ -189,7 +206,7 @@ OpenCVはなぜかインストールが難しかった・・・
 
 [OpenCVを使わずに画像処理にチャレンジ！](https://qiita.com/secang0/items/1229212a37d8c9922901)
 
-# おまけ camera-test.pyの解説
+# 2. おまけ camera-test.pyの解説
 
 ```py
 import picamera
@@ -225,7 +242,7 @@ with picamera.PiCamera() as camera:
         cv2.destroyAllWindows()
 ```
 
-## ord()/chr()について
+## 2.1. ord()/chr()について
 
 https://python.civic-apps.com/char-ord/
 
@@ -275,7 +292,7 @@ python3でははじめから文字列がユニコードなのでunichr関数は�
 "あ" 
 ```
 
-## waitKey(0) についてる0xFFって何？
+## 2.2. waitKey(0) についてる0xFFって何？
 https://www.it-swarm.net/ja/python/cv2waitkey%EF%BC%881%EF%BC%89%E3%81%AE0xff%E3%81%AF%E4%BD%95%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F/824142736/
 
 NumLockがアクティブになっている場合は、ord（ 'q'）が異なる数値を返す可能性があることに注意することも重要です（他のキーでも発生する可能性があります）。たとえば、cを押すと、コードは次のようになります。
